@@ -1,0 +1,181 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#241b51">
+<title>For Nouny ♥</title>
+<style>
+*{box-sizing:border-box}
+body{margin:0;background:radial-gradient(ellipse at 50% 100%,#ef9cc2,transparent 60%),linear-gradient(#21194c,#50408b 56%,#c287cb);color:#fff6ef;font-family:'Arial Rounded MT Bold',system-ui,sans-serif;user-select:none;-webkit-user-select:none}
+main{height:100vh;height:100dvh;display:grid;place-items:center;position:relative;overflow:hidden;isolation:isolate}
+section{text-align:center;width:min(96vw,59svh,490px);container-type:inline-size}
+h1{font:bold 13cqw/1.12 Georgia,serif;letter-spacing:-.055em;margin:0;text-shadow:0 4px #37225366}
+p{font-size:4.2cqw;margin:2cqw 0 1cqw;color:#f3dbff;font-weight:600}
+#stage{position:relative;height:96cqw;display:grid;place-items:center;cursor:pointer;touch-action:manipulation}
+svg{overflow:visible;width:100%}
+#knight{transform-origin:50% 65%;scale:var(--size,1)}
+#meter{display:flex;justify-content:center;gap:1.4cqw;margin:2cqw auto 5cqw}
+#meter svg{width:5cqw;fill:#40245888;stroke:#ffdbed;stroke-width:1.4}
+#meter .lit{fill:#ff5683}
+button{cursor:pointer;border:2px solid #ffbcca;background:linear-gradient(#ff799b,#ec376c);border-radius:50px;color:white;width:64cqw;height:max(44px,16cqw);font:inherit;font-size:max(17px,6.6cqw);font-weight:900;box-shadow:0 1.5cqw #a62356,0 3cqw 5cqw #48205166,inset 0 3px #ffffff42;touch-action:manipulation;text-shadow:0 2px #b1285266}
+button:active{transform:translateY(1cqw);box-shadow:0 .5cqw #a62356}
+.star,.cloud{position:absolute;z-index:-1}
+.star{color:#ffefcf;animation:shine 3s infinite alternate}
+@keyframes shine{to{opacity:.22}}
+.cloud{border-radius:50%;background:linear-gradient(#ffe0f0,#d7aaeb);box-shadow:inset 0 6px #fff6}
+#bouquet,.done #knight{display:none}
+.done #bouquet{display:block}
+.done #stage{cursor:default}
+.done #meter{visibility:hidden}
+.particle{position:absolute;pointer-events:none;line-height:1}
+@media(prefers-reduced-motion:reduce){.star{animation:none}}
+</style>
+<main>
+<section>
+<header aria-live="polite"><h1>For Nouny</h1><p>Keep pressing for a surprise!</p></header>
+<div id="stage">
+<svg id="knight" viewBox="0 0 400 384" role="img" aria-label="A tiny silver knight holding a pink heart">
+<defs>
+<linearGradient id="silver" x2=".25" y2="1">
+<stop stop-color="#fffaff"/><stop offset=".48" stop-color="#d2e1ff"/><stop offset="1" stop-color="#827ec1"/>
+</linearGradient>
+<linearGradient id="pink" x2="0" y2="1"><stop stop-color="#ff9ab8"/><stop offset=".52" stop-color="#ff4b80"/><stop offset="1" stop-color="#c51d59"/></linearGradient>
+<g id="side">
+<path fill="#9f255b" d="M155 217Q114 290 72 329Q102 350 174 337Z"/>
+<path fill="url(#silver)" d="M146 289L139 326Q110 334 121 351Q149 361 190 351L187 298Z"/>
+<path fill="none" d="M139 326L169 329M142 308L168 311"/>
+<path fill="url(#silver)" d="M156 242Q117 227 108 274Q124 288 158 278Z"/>
+</g>
+<g id="hand" fill="url(#silver)">
+<path d="M121 281Q132 268 151 281L166 296Q171 317 146 321Q112 315 121 281Z"/>
+<path fill="none" stroke-width="4" d="M125 289L139 297M122 300L134 307"/>
+</g>
+<path id="spark" fill="#ffe8a5" d="M0-16Q2-2 11 0Q2 2 0 16Q-2 2-11 0Q-2-2 0-16"/>
+</defs>
+<ellipse cx="200" cy="355" rx="119" ry="15" fill="#321b5c" opacity=".36"/>
+<use href="#spark" x="61" y="181"/><use href="#spark" x="337" y="255"/><use href="#spark" x="305" y="74"/>
+<g stroke="#302047" stroke-width="6" stroke-linejoin="round" stroke-linecap="round">
+<use href="#side"/><use href="#side" transform="translate(400) scale(-1 1)"/>
+<path fill="#676096" d="M146 225H254L240 311Q200 329 160 311Z"/>
+<g transform="rotate(-5 200 183)">
+<path fill="url(#pink)" d="M186 94C175 53 142 60 108 79L116 65L84 77Q98 20 157 22Q214 18 213 94Z"/>
+<path fill="none" stroke="#ffc5cf" stroke-width="7" d="M117 48Q143 29 167 37"/>
+<rect x="176" y="71" width="48" height="34" rx="12" fill="#ffce66"/>
+<path fill="url(#silver)" d="M89 184Q89 87 200 87Q311 87 311 184V206Q299 255 200 255Q101 255 89 206Z"/>
+<path fill="#302047" d="M97 167Q200 139 303 167L295 214Q200 251 105 214Z"/>
+<path fill="url(#silver)" d="M181 89Q200 82 219 89L224 151L200 171L176 151Z"/>
+<path fill="none" stroke="white" stroke-width="9" d="M119 141Q131 121 151 116M195 101V136"/>
+<path fill="url(#silver)" d="M88 194Q200 247 312 194L306 229Q200 291 94 229Z"/>
+<path fill="none" d="M169 228V242M189 231V247M211 231V247M231 228V242"/>
+<g fill="#ffcf70"><circle cx="96" cy="197" r="14"/><circle cx="304" cy="197" r="14"/></g>
+<g fill="#fffbea" stroke="none"><rect x="148" y="171" width="15" height="30" rx="8"/><rect x="237" y="171" width="15" height="30" rx="8"/></g>
+<path stroke="#ff91af" stroke-width="8" d="M128 197h8M264 197h8"/>
+</g>
+<g id="love">
+<path fill="url(#pink)" d="M200 343C183 331 132 304 140 270C146 242 182 238 200 264C218 238 254 242 260 270C268 304 217 331 200 343Z"/>
+<path fill="none" stroke="#ffe3ec" stroke-width="8" d="M155 273Q158 261 171 261"/>
+</g>
+<use href="#hand"/><use href="#hand" transform="translate(400) scale(-1 1)"/>
+</g>
+</svg>
+<svg id="bouquet" viewBox="0 0 400 384" role="img" aria-label="A bouquet of pink and gold flowers tied with a bow">
+<defs><g id="flower" stroke="#693055" stroke-width="3">
+<path fill="currentColor" d="M0-29C28-65 59-25 31-10C74 2 46 48 17 26C15 70-33 54-21 22C-62 40-66-13-34-13C-56-46-13-64 0-29Z"/>
+<circle r="14" fill="#ffcc54"/></g></defs>
+<g stroke="#31204b" stroke-width="5" stroke-linejoin="round">
+<path fill="#68c9a0" d="M200 291Q65 257 40 155Q121 163 200 291Q247 167 365 147Q316 263 200 291Z"/>
+<path fill="#ffe4dc" d="M70 195L330 195L225 354H175Z"/>
+<path fill="#ffb7c9" d="M70 195L239 333L225 354H175Z"/>
+<path fill="#ff5685" d="M200 294C88 219 112 362 200 304C288 362 312 219 200 294Z"/>
+<circle cx="200" cy="298" r="16" fill="#ff90aa"/>
+</g>
+<use href="#flower" x="200" y="87" color="#ff7096"/>
+<use href="#flower" x="125" y="122" color="#fff3db"/>
+<use href="#flower" x="275" y="122" color="#ffba67"/>
+<use href="#flower" x="101" y="187" color="#ff789c"/>
+<use href="#flower" x="299" y="187" color="#fff3db"/>
+<use href="#flower" x="165" y="198" color="#ffcf70"/>
+<use href="#flower" x="235" y="195" color="#ff5587"/>
+</svg>
+</div>
+<div id="meter" role="progressbar" aria-label="Presses" aria-valuemin="0" aria-valuemax="20" aria-valuenow="0"></div>
+<button>Press me ♥</button>
+</section>
+</main>
+<script>
+const $ = selector => document.querySelector(selector)
+const main = $('main'), stage = $('#stage'), meter = $('#meter'), button = $('button')
+const reduced = matchMedia('(prefers-reduced-motion: reduce)')
+const total = 20
+let count = 0
+for(let i=0;i<10;i++){
+  meter.insertAdjacentHTML('beforeend','<svg viewBox="0 0 24 24"><path d="M12 22C-10 8 6-5 12 6C18-5 34 8 12 22Z"/></svg>')
+}
+for(let i=0;i<85;i++){
+  const star = document.createElement('span')
+  star.className='star'
+  star.setAttribute('aria-hidden','true')
+  star.textContent=i%5?'·':'✦'
+  star.style.cssText='left:'+Math.random()*100+'%;top:'+Math.random()*95+'%;font-size:'+(10+Math.random()*16)+'px;animation-delay:-'+Math.random()*4+'s'
+  main.append(star)
+}
+for(let i=0;i<=12;i++){
+  const cloud=document.createElement('div')
+  cloud.className='cloud'
+  cloud.style.cssText='width:20vw;height:32vh;left:'+(i*8.33-10)+'%;bottom:'+(-30+Math.abs(i-6)*1.65+Math.sin(i*4)*1.6)+'vh'
+  main.append(cloud)
+}
+function burst(final){
+  if(reduced.matches)return
+  for(let i=0;i<(final?72:4);i++){
+    const item=document.createElement('span')
+    item.className='particle'
+    item.setAttribute('aria-hidden','true')
+    item.textContent=final?['🌸','🌼','🌷','💮'][i%4]:'♥'
+    item.style.color=['#ff679c','#ffd2dc'][i%2]
+    item.style.fontSize=(16+Math.random()*24)+'px'
+    stage.append(item)
+    const angle=Math.random()*Math.PI*2
+    const distance=stage.clientWidth*(final?.4+Math.random()*1.2:.18+Math.random()*.24)
+    const x=Math.cos(angle)*distance,y=Math.sin(angle)*distance
+    item.animate([
+      {transform:'scale(.1)'},
+      {transform:'translate('+x+'px,'+y+'px) rotate(120deg)',offset:.6},
+      {transform:'translate('+x*1.2+'px,'+(y+(final?230:-50))+'px) rotate(210deg)',opacity:0}
+    ],{duration:final?1300+Math.random()*1500:650,easing:'ease-out'}).onfinish=()=>item.remove()
+  }
+}
+function press(){
+  const restart=count===total
+  count=restart?0:count+1
+  const done=count===total
+  main.classList.toggle('done',done)
+  meter.setAttribute('aria-valuenow',count)
+  Array.from(meter.children).forEach((heart,i)=>{
+    heart.classList.toggle('lit',count>=2*i+1)
+    heart.style.opacity=count===2*i+1?.55:1
+  })
+  $('#knight').style.setProperty('--size',1+count*.006)
+  if(done||restart){
+    $('h1').textContent=done?'My love ♥':'For Nouny'
+    $('p').textContent=done?'These are for you, Nouny.':'Keep pressing for a surprise!'
+    button.textContent=done?'Play again':'Press me ♥'
+  }
+  if(done){
+    button.disabled=true
+    setTimeout(()=>{button.disabled=false},1200)
+  }
+  if(restart)return
+  burst(done)
+  if(!reduced.matches){
+    const art=$(done?'#bouquet':'#knight')
+    art.getAnimations().forEach(a=>a.cancel())
+    art.animate([{transform:done?'scale(.05)':'scale(.93)'},
+      {transform:'scale(1.06) rotate('+(count%2?4:-4)+'deg)'},{transform:'none'}],
+      {duration:done?650:220,easing:'ease-out'})
+  }
+}
+button.onclick=press
+stage.onclick=()=>{if(count<total)press()}
+</script>
+</html>
